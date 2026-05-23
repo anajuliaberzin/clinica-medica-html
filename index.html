@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas do documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Clínica Médica Vida Plena – Cuidando da sua saúde com excelência e dedicação." />
+
+  <!-- Favicon usando emoji médico como Data URI SVG -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+
+  <title>Clínica Médica Vida Plena – Página Principal</title>
+
+  <!-- Estilos inline mínimos para organização visual sem frameworks -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f9ff; color: #222; }
+    header { background-color: #005f99; color: white; text-align: center; padding: 10px 0; }
+    header img { width: 100%; max-height: 200px; object-fit: cover; display: block; }
+    nav { background-color: #003f6b; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+    nav ul li a { display: block; color: white; text-decoration: none; padding: 14px 20px; }
+    nav ul li a:hover { background-color: #005f99; }
+    nav ul li a.ativo { background-color: #007bbd; font-weight: bold; }
+    main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+    footer { background-color: #003f6b; color: #cce4f7; text-align: center; padding: 20px; margin-top: 40px; }
+    footer a { color: #7ecff7; }
+    h1, h2, h3 { color: #005f99; }
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+    th, td { border: 1px solid #aac; padding: 8px 12px; text-align: left; }
+    th { background-color: #005f99; color: white; }
+    tr:nth-child(even) { background-color: #e8f3ff; }
+    form label { display: block; margin-top: 12px; font-weight: bold; }
+    form input, form textarea, form select { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+    form button { margin-top: 14px; padding: 10px 24px; cursor: pointer; }
+    .btn-enviar { background-color: #005f99; color: white; border: none; border-radius: 4px; }
+    .btn-limpar { background-color: #ccc; color: #333; border: none; border-radius: 4px; margin-left: 10px; }
+    .especialidades-grid { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+    .especialidades-grid li { background: #e0f0ff; border-left: 4px solid #005f99; padding: 8px 14px; flex: 1 1 180px; }
+    blockquote { border-left: 4px solid #005f99; margin: 20px 0; padding: 10px 20px; background: #eef6ff; font-style: italic; color: #444; }
+    .iframe-mapa { width: 100%; border: none; height: 350px; }
+    .banner-placeholder { background: linear-gradient(135deg, #005f99, #00a8cc); color: white; text-align: center;
+      padding: 50px 20px; font-size: 2rem; font-weight: bold; letter-spacing: 1px; }
+    .card-info { background: #fff; border: 1px solid #c5dff0; border-radius: 6px; padding: 16px; margin-bottom: 20px; }
+    audio, video { width: 100%; margin-top: 10px; border-radius: 6px; }
+    hr { border: none; border-top: 2px solid #c5dff0; margin: 30px 0; }
+    img.foto-clinica { width: 100%; max-width: 700px; display: block; margin: 16px auto; border-radius: 8px;
+      border: 2px solid #c5dff0; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header>
+    <!-- Banner principal da clínica -->
+    <img
+      src="assets/img/banner-principal.jpg"
+      alt="Banner da Clínica Médica Vida Plena"
+      onerror="this.style.display='none'" />
+
+    <!-- Título exibido quando a imagem não carrega ou como complemento -->
+    <div class="banner-placeholder">
+      🏥 Clínica Médica Vida Plena
+    </div>
+  </header>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html" class="ativo" aria-current="page">Página Principal</a></li>
+      <li><a href="sobre.html">Sobre a Clínica</a></li>
+      <li><a href="horarios.html">Horário de Atendimento</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- Seção de boas-vindas -->
+    <section aria-labelledby="sec-boas-vindas">
+      <h1 id="sec-boas-vindas">Bem-vindo à Clínica Médica Vida Plena</h1>
+
+      <p>
+        Na <strong>Clínica Médica Vida Plena</strong>, nossa missão é oferecer atendimento
+        humanizado e de <em>alta qualidade</em> para toda a família. Contamos com uma equipe
+        de profissionais <mark>altamente qualificados</mark> e estrutura moderna para cuidar
+        da sua saúde com <strong>dedicação</strong> e <em>responsabilidade</em>.
+      </p>
+
+      <p>
+        Estamos localizados no coração da cidade, atendendo pacientes de todas as idades há
+        mais de <strong>15 anos</strong>. Agende sua consulta e cuide da sua saúde conosco!
+      </p>
+
+      <!-- Imagem ilustrativa da clínica -->
+      <figure>
+        <img
+          class="foto-clinica"
+          src="assets/img/recepcao.jpg"
+          alt="Recepção moderna e acolhedora da Clínica Vida Plena"
+          onerror="this.src='https://placehold.co/700x350/005f99/ffffff?text=Recep%C3%A7%C3%A3o+da+Cl%C3%ADnica'" />
+        <figcaption style="text-align:center; color:#555; font-size:0.9em;">
+          Recepção da Clínica Médica Vida Plena
+        </figcaption>
+      </figure>
+    </section>
+
+    <hr />
+
+    <!-- Seção de especialidades -->
+    <section aria-labelledby="sec-especialidades">
+      <h2 id="sec-especialidades">Nossas Especialidades</h2>
+      <p>Oferecemos atendimento em diversas áreas da medicina para garantir o cuidado completo da sua saúde:</p>
+
+      <!-- Lista de especialidades médicas -->
+      <ul class="especialidades-grid">
+        <li>🩺 Clínica Geral</li>
+        <li>🧠 Psicologia</li>
+        <li>👶 Pediatria</li>
+        <li>👁️ Oftalmologia</li>
+        <li>❤️ Cardiologia</li>
+        <li>🦷 Odontologia</li>
+        <li>🦴 Ortopedia</li>
+        <li>🤰 Ginecologia e Obstetrícia</li>
+        <li>💊 Endocrinologia</li>
+        <li>🔬 Dermatologia</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- Seção de diferenciais -->
+    <section aria-labelledby="sec-diferenciais">
+      <h2 id="sec-diferenciais">Por que escolher a Vida Plena?</h2>
+
+      <article class="card-info">
+        <h3>Estrutura Completa</h3>
+        <p>
+          Nossas instalações foram projetadas para oferecer <strong>conforto</strong> e
+          <em>segurança</em> em todos os ambientes. Contamos com salas de espera amplas,
+          consultórios equipados e laboratório próprio.
+        </p>
+      </article>
+
+      <article class="card-info">
+        <h3>Atendimento Humanizado</h3>
+        <p>
+          Acreditamos que cada paciente é <mark>único</mark>. Por isso, nosso atendimento
+          é personalizado e focado no bem-estar físico e emocional de cada pessoa.
+        </p>
+      </article>
+
+      <article class="card-info">
+        <h3>Tecnologia de Ponta</h3>
+        <p>
+          Investimos continuamente em equipamentos modernos e em atualização constante de
+          nossa equipe médica, garantindo diagnósticos <strong>precisos</strong> e
+          tratamentos <em>eficazes</em>.
+        </p>
+      </article>
+    </section>
+
+    <hr />
+
+    <!-- Seção de mídia: vídeo institucional -->
+    <section aria-labelledby="sec-midia">
+      <h2 id="sec-midia">Conheça Nossa Clínica</h2>
+      <p>Assista ao nosso vídeo institucional e saiba mais sobre a estrutura e os serviços oferecidos:</p>
+
+      <!-- Elemento de vídeo HTML5 com controles nativos -->
+      <video
+        controls
+        poster="assets/img/thumb-video.jpg"
+        aria-label="Vídeo institucional da Clínica Médica Vida Plena">
+        <source src="assets/video/institucional.mp4" type="video/mp4" />
+        <source src="assets/video/institucional.webm" type="video/webm" />
+        <!-- Fallback para navegadores que não suportam o elemento video -->
+        <p>
+          Seu navegador não suporta vídeo HTML5.
+          <a href="assets/video/institucional.mp4">Clique aqui para baixar o vídeo.</a>
+        </p>
+      </video>
+
+      <!-- Elemento de áudio: mensagem de boas-vindas -->
+      <h3>Mensagem de Boas-Vindas</h3>
+      <p>Ouça a mensagem de boas-vindas da nossa diretora clínica:</p>
+      <audio controls aria-label="Mensagem de boas-vindas da diretora clínica">
+        <source src="assets/audio/boas-vindas.mp3" type="audio/mpeg" />
+        <source src="assets/audio/boas-vindas.ogg" type="audio/ogg" />
+        <!-- Fallback para navegadores sem suporte a áudio HTML5 -->
+        <p>
+          Seu navegador não suporta áudio HTML5.
+          <a href="assets/audio/boas-vindas.mp3">Baixar áudio</a>
+        </p>
+      </audio>
+    </section>
+
+    <hr />
+
+    <!-- Barra lateral com informações rápidas -->
+    <aside aria-label="Informações rápidas">
+      <h2>Informações Rápidas</h2>
+      <ul>
+        <li>📞 <strong>Telefone:</strong> (11) 3456-7890</li>
+        <li>📱 <strong>WhatsApp:</strong> (11) 98765-4321</li>
+        <li>📧 <strong>E-mail:</strong> <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a></li>
+        <li>📍 <strong>Endereço:</strong> Av. da Saúde, 1500 – Centro, São Paulo – SP</li>
+        <li>🕐 <strong>Seg–Sex:</strong> 08h às 19h</li>
+        <li>🕐 <strong>Sábados:</strong> 08h às 14h</li>
+      </ul>
+      <p>
+        <a href="contato.html">Entre em contato</a> ou
+        <a href="horarios.html">consulte nossos horários</a>.
+      </p>
+    </aside>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer>
+    <p>
+      📞 <strong>(11) 3456-7890</strong> &nbsp;|&nbsp;
+      📱 <strong>(11) 98765-4321</strong> &nbsp;|&nbsp;
+      📧 <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a>
+    </p>
+    <p>
+      📍 Av. da Saúde, 1500 – Centro, São Paulo – SP, 01310-100
+    </p>
+    <p>
+      &copy; 2025 Clínica Médica Vida Plena. Todos os direitos reservados. |
+      <a href="sobre.html">Sobre nós</a>
+    </p>
+  </footer>
+
+</body>
+</html>

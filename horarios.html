@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas do documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Confira os horários de atendimento da Clínica Médica Vida Plena por especialidade." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+
+  <title>Horários de Atendimento – Clínica Médica Vida Plena</title>
+
+  <!-- Estilos compartilhados entre as páginas -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f9ff; color: #222; }
+    header { background-color: #005f99; color: white; text-align: center; padding: 10px 0; }
+    header img { width: 100%; max-height: 200px; object-fit: cover; display: block; }
+    nav { background-color: #003f6b; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+    nav ul li a { display: block; color: white; text-decoration: none; padding: 14px 20px; }
+    nav ul li a:hover { background-color: #005f99; }
+    nav ul li a.ativo { background-color: #007bbd; font-weight: bold; }
+    main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+    footer { background-color: #003f6b; color: #cce4f7; text-align: center; padding: 20px; margin-top: 40px; }
+    footer a { color: #7ecff7; }
+    h1, h2, h3 { color: #005f99; }
+    hr { border: none; border-top: 2px solid #c5dff0; margin: 30px 0; }
+
+    /* Estilo do banner desta página */
+    .banner-horarios { background: linear-gradient(135deg, #7b2d8b, #005f99); color: white;
+      text-align: center; padding: 50px 20px; font-size: 2rem; font-weight: bold; letter-spacing: 1px; }
+
+    /* Tabela de horários */
+    .tabela-horarios { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    .tabela-horarios caption { font-size: 1.1em; font-weight: bold; color: #005f99;
+      margin-bottom: 8px; caption-side: top; text-align: left; }
+    .tabela-horarios thead th { background-color: #005f99; color: white; padding: 12px 16px;
+      text-align: center; border: 1px solid #004d80; }
+    .tabela-horarios thead th:first-child { text-align: left; }
+    .tabela-horarios tbody td { border: 1px solid #b8d4ec; padding: 10px 16px; text-align: center; }
+    .tabela-horarios tbody td:first-child { text-align: left; font-weight: bold; color: #003f6b; }
+    .tabela-horarios tbody tr:nth-child(even) { background-color: #e8f3ff; }
+    .tabela-horarios tbody tr:hover { background-color: #d0e9ff; }
+    .tabela-horarios tfoot td { background-color: #f0f7ff; border: 1px solid #b8d4ec;
+      padding: 10px 16px; font-size: 0.9em; color: #555; }
+
+    /* Legenda de disponibilidade */
+    .legenda { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .legenda li { padding: 6px 12px; border-radius: 4px; font-size: 0.9em; font-weight: bold; }
+    .legenda .disponivel { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+    .legenda .parcial { background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+    .legenda .indisponivel { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+    /* Aviso importante */
+    .aviso { background: #fff3cd; border-left: 4px solid #ffc107; padding: 14px 18px;
+      margin: 20px 0; border-radius: 0 6px 6px 0; }
+    .aviso strong { color: #856404; }
+
+    /* Card de informação adicional */
+    .card-info { background: #fff; border: 1px solid #c5dff0; border-top: 4px solid #005f99;
+      border-radius: 6px; padding: 16px; margin-bottom: 20px; }
+    .card-info h3 { margin-top: 0; color: #005f99; }
+
+    /* Lista com ícones */
+    .lista-info { list-style: none; padding: 0; }
+    .lista-info li { padding: 8px 0; border-bottom: 1px solid #e8f3ff; }
+    .lista-info li:last-child { border-bottom: none; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header>
+    <!-- Banner da página de Horários -->
+    <img
+      src="assets/img/banner-horarios.jpg"
+      alt="Banner de Horários de Atendimento da Clínica Vida Plena"
+      onerror="this.style.display='none'" />
+
+    <div class="banner-horarios">
+      🕐 Horários de Atendimento
+    </div>
+  </header>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html">Página Principal</a></li>
+      <li><a href="sobre.html">Sobre a Clínica</a></li>
+      <li><a href="horarios.html" class="ativo" aria-current="page">Horário de Atendimento</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- Seção de introdução aos horários -->
+    <section aria-labelledby="sec-intro-horarios">
+      <h1 id="sec-intro-horarios">Horários de Atendimento</h1>
+
+      <p>
+        Na <strong>Clínica Médica Vida Plena</strong>, trabalhamos com horários flexíveis para
+        atender às necessidades da sua rotina. Consulte abaixo os horários por especialidade
+        e planeje sua visita com antecedência.
+      </p>
+
+      <p>
+        <em>
+          Recomendamos o agendamento prévio para garantir disponibilidade de horário.
+          Atendimento de urgência está disponível durante o horário de funcionamento da
+          Clínica Geral.
+        </em>
+      </p>
+
+      <!-- Aviso sobre agendamento -->
+      <div class="aviso" role="note" aria-label="Aviso sobre agendamento">
+        <strong>⚠️ Atenção:</strong> Para agendamentos, ligue para
+        <strong>(11) 3456-7890</strong> ou acesse nossa página de
+        <a href="contato.html">Contato</a>. Consultas sem agendamento estão sujeitas
+        à disponibilidade de vagas no dia.
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Tabela de horários por especialidade -->
+    <section aria-labelledby="sec-tabela">
+      <h2 id="sec-tabela">Tabela de Horários por Especialidade</h2>
+
+      <!-- Legenda de disponibilidade -->
+      <ul class="legenda" aria-label="Legenda da tabela de horários">
+        <li class="disponivel">✔ Atendimento normal</li>
+        <li class="parcial">⬤ Atendimento parcial</li>
+        <li class="indisponivel">✘ Sem atendimento</li>
+      </ul>
+
+      <!-- Tabela completa com thead, tbody e tfoot -->
+      <table class="tabela-horarios" aria-describedby="sec-tabela">
+        <caption>Horários de atendimento – atualizado em janeiro de 2025</caption>
+
+        <!-- Cabeçalho da tabela -->
+        <thead>
+          <tr>
+            <th scope="col">Especialidade / Serviço</th>
+            <th scope="col">Segunda a Sexta</th>
+            <th scope="col">Sábados</th>
+            <th scope="col">Domingos</th>
+            <th scope="col">Feriados</th>
+          </tr>
+        </thead>
+
+        <!-- Corpo da tabela com os horários de cada especialidade -->
+        <tbody>
+          <tr>
+            <td>🩺 Clínica Geral</td>
+            <td>08h – 19h</td>
+            <td>08h – 14h</td>
+            <td>–</td>
+            <td>08h – 14h</td>
+          </tr>
+          <tr>
+            <td>🧠 Psicologia</td>
+            <td>08h – 19h</td>
+            <td>08h – 14h</td>
+            <td>–</td>
+            <td>08h – 14h</td>
+          </tr>
+          <tr>
+            <td>👶 Pediatria</td>
+            <td>08h – 19h</td>
+            <td>08h – 18h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>👁️ Oftalmologia</td>
+            <td>08h – 19h</td>
+            <td>08h – 18h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>❤️ Cardiologia</td>
+            <td>09h – 18h</td>
+            <td>09h – 13h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>🦴 Ortopedia</td>
+            <td>08h – 17h</td>
+            <td>08h – 12h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>🤰 Ginecologia e Obstetrícia</td>
+            <td>08h – 18h</td>
+            <td>08h – 14h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>🔬 Dermatologia</td>
+            <td>09h – 17h</td>
+            <td>09h – 13h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>💊 Endocrinologia</td>
+            <td>08h – 17h</td>
+            <td>–</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>🧪 Laboratório de Análises</td>
+            <td>07h – 17h</td>
+            <td>07h – 12h</td>
+            <td>–</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>📞 Telemedicina</td>
+            <td>08h – 20h</td>
+            <td>08h – 16h</td>
+            <td>09h – 13h</td>
+            <td>09h – 13h</td>
+          </tr>
+        </tbody>
+
+        <!-- Rodapé da tabela com notas gerais -->
+        <tfoot>
+          <tr>
+            <td colspan="5">
+              * O símbolo "–" indica que não há atendimento presencial nesse dia.
+              Serviços de telemedicina podem ter horários diferenciados.
+              Confira disponibilidade por telefone.
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Informações adicionais de atendimento -->
+    <section aria-labelledby="sec-info-adicionais">
+      <h2 id="sec-info-adicionais">Informações Adicionais</h2>
+
+      <div style="display:flex; flex-wrap:wrap; gap:16px;">
+
+        <!-- Card: Agendamento -->
+        <article class="card-info" style="flex:1 1 260px;">
+          <h3>📅 Como Agendar</h3>
+          <ul class="lista-info">
+            <li>📞 Telefone: <strong>(11) 3456-7890</strong></li>
+            <li>📱 WhatsApp: <strong>(11) 98765-4321</strong></li>
+            <li>💻 Formulário online na página de <a href="contato.html">Contato</a></li>
+            <li>🏥 Presencialmente na recepção</li>
+          </ul>
+        </article>
+
+        <!-- Card: Planos aceitos -->
+        <article class="card-info" style="flex:1 1 260px;">
+          <h3>💳 Planos Aceitos</h3>
+          <ul class="lista-info">
+            <li>Unimed</li>
+            <li>Bradesco Saúde</li>
+            <li>Amil</li>
+            <li>SulAmérica</li>
+            <li>Porto Seguro Saúde</li>
+            <li>Hapvida</li>
+            <li>Particular (com desconto)</li>
+          </ul>
+        </article>
+
+        <!-- Card: Documentos necessários -->
+        <article class="card-info" style="flex:1 1 260px;">
+          <h3>📋 Documentos Necessários</h3>
+          <ul class="lista-info">
+            <li>Documento de identidade com foto</li>
+            <li>Cartão do plano de saúde (se houver)</li>
+            <li>Pedido médico (para exames)</li>
+            <li>Exames anteriores (se disponíveis)</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Urgência e emergência -->
+    <section aria-labelledby="sec-urgencia">
+      <h2 id="sec-urgencia">Atendimento de Urgência</h2>
+
+      <p>
+        Em casos de <strong>urgência médica</strong>, o atendimento na Clínica Geral está
+        disponível durante todo o horário de funcionamento,
+        <em>sem necessidade de agendamento prévio</em>.
+      </p>
+
+      <p>
+        Para <strong>emergências graves</strong>, entre em contato com os serviços de emergência:
+      </p>
+
+      <ul>
+        <li>🚑 <strong>SAMU:</strong> <a href="tel:192">192</a></li>
+        <li>🚒 <strong>Corpo de Bombeiros:</strong> <a href="tel:193">193</a></li>
+        <li>🏥 <strong>Hospital mais próximo:</strong> Hospital das Clínicas – (11) 3069-6000</li>
+      </ul>
+
+      <p>
+        <small>
+          * Para situações de risco de vida, dirija-se imediatamente ao pronto-socorro
+          mais próximo ou ligue para o SAMU (192).
+        </small>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer>
+    <p>
+      📞 <strong>(11) 3456-7890</strong> &nbsp;|&nbsp;
+      📱 <strong>(11) 98765-4321</strong> &nbsp;|&nbsp;
+      📧 <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a>
+    </p>
+    <p>
+      📍 Av. da Saúde, 1500 – Centro, São Paulo – SP, 01310-100
+    </p>
+    <p>
+      &copy; 2025 Clínica Médica Vida Plena. Todos os direitos reservados. |
+      <a href="index.html">Página Principal</a>
+    </p>
+  </footer>
+
+</body>
+</html>

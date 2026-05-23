@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas do documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Entre em contato com a Clínica Médica Vida Plena. Telefone, endereço, localização e formulário de contato." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+
+  <title>Contato – Clínica Médica Vida Plena</title>
+
+  <!-- Estilos compartilhados entre as páginas -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f9ff; color: #222; }
+    header { background-color: #005f99; color: white; text-align: center; padding: 10px 0; }
+    header img { width: 100%; max-height: 200px; object-fit: cover; display: block; }
+    nav { background-color: #003f6b; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+    nav ul li a { display: block; color: white; text-decoration: none; padding: 14px 20px; }
+    nav ul li a:hover { background-color: #005f99; }
+    nav ul li a.ativo { background-color: #007bbd; font-weight: bold; }
+    main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+    footer { background-color: #003f6b; color: #cce4f7; text-align: center; padding: 20px; margin-top: 40px; }
+    footer a { color: #7ecff7; }
+    h1, h2, h3 { color: #005f99; }
+    hr { border: none; border-top: 2px solid #c5dff0; margin: 30px 0; }
+
+    /* Banner desta página */
+    .banner-contato { background: linear-gradient(135deg, #b34a00, #005f99); color: white;
+      text-align: center; padding: 50px 20px; font-size: 2rem; font-weight: bold; letter-spacing: 1px; }
+
+    /* Layout de duas colunas para info + formulário */
+    .contato-grid { display: flex; flex-wrap: wrap; gap: 24px; }
+    .contato-grid .col-info { flex: 1 1 260px; }
+    .contato-grid .col-form { flex: 2 1 380px; }
+
+    /* Cards de informação de contato */
+    .card-contato { background: #fff; border: 1px solid #c5dff0; border-left: 4px solid #005f99;
+      border-radius: 0 6px 6px 0; padding: 14px 16px; margin-bottom: 16px; }
+    .card-contato h3 { margin: 0 0 8px; color: #005f99; font-size: 1em; }
+    .card-contato p { margin: 0; line-height: 1.7; }
+    .card-contato a { color: #005f99; text-decoration: none; }
+    .card-contato a:hover { text-decoration: underline; }
+
+    /* Formulário de contato */
+    .form-contato { background: #fff; border: 1px solid #c5dff0; border-radius: 8px; padding: 24px; }
+    .form-contato h2 { margin-top: 0; }
+    .form-contato .campo { margin-bottom: 16px; }
+    .form-contato label { display: block; font-weight: bold; margin-bottom: 4px; color: #003f6b; }
+    .form-contato label .obrigatorio { color: #cc0000; margin-left: 2px; font-size: 0.9em; }
+    .form-contato input[type="text"],
+    .form-contato input[type="email"],
+    .form-contato input[type="tel"],
+    .form-contato select,
+    .form-contato textarea { width: 100%; padding: 10px; border: 1px solid #aac; border-radius: 4px;
+      box-sizing: border-box; font-size: 1em; font-family: inherit; background: #f9fbff; }
+    .form-contato input:focus,
+    .form-contato select:focus,
+    .form-contato textarea:focus { outline: 2px solid #005f99; border-color: #005f99; background: #fff; }
+    .form-contato textarea { resize: vertical; min-height: 130px; }
+    .form-contato .linha-botoes { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+    .btn-enviar { background-color: #005f99; color: white; border: none; border-radius: 4px;
+      padding: 11px 28px; font-size: 1em; cursor: pointer; }
+    .btn-enviar:hover { background-color: #004477; }
+    .btn-limpar { background-color: #e0e0e0; color: #333; border: none; border-radius: 4px;
+      padding: 11px 24px; font-size: 1em; cursor: pointer; }
+    .btn-limpar:hover { background-color: #c0c0c0; }
+
+    /* Iframe do mapa */
+    .mapa-wrapper { margin-top: 20px; border: 2px solid #c5dff0; border-radius: 8px; overflow: hidden; }
+    .mapa-wrapper iframe { width: 100%; height: 380px; border: none; display: block; }
+
+    /* Lista de canais de atendimento */
+    .lista-canais { list-style: none; padding: 0; }
+    .lista-canais li { padding: 8px 0; border-bottom: 1px solid #e0eeff; }
+    .lista-canais li:last-child { border-bottom: none; }
+    .lista-canais a { color: #005f99; text-decoration: none; }
+    .lista-canais a:hover { text-decoration: underline; }
+
+    /* Nota de privacidade */
+    .nota-privacidade { font-size: 0.85em; color: #666; margin-top: 12px;
+      background: #f0f7ff; border: 1px solid #d0e8ff; border-radius: 4px; padding: 10px 14px; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header>
+    <!-- Banner da página de Contato -->
+    <img
+      src="assets/img/banner-contato.jpg"
+      alt="Banner de Contato da Clínica Vida Plena"
+      onerror="this.style.display='none'" />
+
+    <div class="banner-contato">
+      📞 Fale Conosco
+    </div>
+  </header>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html">Página Principal</a></li>
+      <li><a href="sobre.html">Sobre a Clínica</a></li>
+      <li><a href="horarios.html">Horário de Atendimento</a></li>
+      <li><a href="contato.html" class="ativo" aria-current="page">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <main>
+
+    <section aria-labelledby="sec-contato-titulo">
+      <h1 id="sec-contato-titulo">Entre em Contato</h1>
+      <p>
+        Estamos prontos para atendê-lo! Entre em contato pelos canais abaixo ou
+        preencha o formulário e responderemos em até <strong>24 horas úteis</strong>.
+      </p>
+    </section>
+
+    <!-- Grade principal: informações + formulário -->
+    <div class="contato-grid">
+
+      <!-- Coluna esquerda: dados de contato -->
+      <aside class="col-info" aria-label="Dados de contato e localização">
+
+        <!-- Card: Telefones -->
+        <div class="card-contato">
+          <h3>📞 Telefones</h3>
+          <p>
+            Fixo: <a href="tel:+551134567890">(11) 3456-7890</a><br />
+            Fixo 2: <a href="tel:+551134567891">(11) 3456-7891</a><br />
+            Fax: (11) 3456-7892
+          </p>
+        </div>
+
+        <!-- Card: WhatsApp -->
+        <div class="card-contato">
+          <h3>💬 WhatsApp</h3>
+          <p>
+            <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer">
+              (11) 98765-4321
+            </a><br />
+            <small>Seg–Sex: 08h às 19h | Sáb: 08h às 14h</small>
+          </p>
+        </div>
+
+        <!-- Card: E-mail -->
+        <div class="card-contato">
+          <h3>📧 E-mail</h3>
+          <p>
+            Geral: <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a><br />
+            Agendamentos: <a href="mailto:agenda@vidaplena.med.br">agenda@vidaplena.med.br</a><br />
+            Financeiro: <a href="mailto:financeiro@vidaplena.med.br">financeiro@vidaplena.med.br</a>
+          </p>
+        </div>
+
+        <!-- Card: Endereço -->
+        <div class="card-contato">
+          <h3>📍 Endereço</h3>
+          <p>
+            Av. da Saúde, 1500<br />
+            Centro – São Paulo – SP<br />
+            CEP: 01310-100<br /><br />
+            <strong>Referência:</strong> Próximo ao metrô Consolação,<br />
+            ao lado do Banco do Brasil.
+          </p>
+        </div>
+
+        <!-- Card: Redes Sociais -->
+        <div class="card-contato">
+          <h3>🌐 Redes Sociais</h3>
+          <ul class="lista-canais">
+            <li>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                Instagram @vidaplena.med
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                Facebook /clinicavidaplena
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                YouTube Canal Vida Plena
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </aside>
+
+      <!-- Coluna direita: formulário de contato -->
+      <section class="col-form" aria-labelledby="sec-formulario">
+
+        <div class="form-contato">
+          <h2 id="sec-formulario">Envie uma Mensagem</h2>
+
+          <!--
+            Formulário de contato.
+            action="#" é usado como placeholder; em produção, substituir pelo endpoint do servidor.
+            method="post" para envio seguro dos dados.
+          -->
+          <form
+            action="#"
+            method="post"
+            id="form-contato"
+            novalidate
+            aria-label="Formulário de contato">
+
+            <!-- Campo: Nome completo -->
+            <div class="campo">
+              <label for="nome">
+                Nome Completo <span class="obrigatorio" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Ex.: Maria da Silva"
+                required
+                aria-required="true"
+                autocomplete="name"
+                maxlength="120" />
+            </div>
+
+            <!-- Campo: E-mail -->
+            <div class="campo">
+              <label for="email">
+                E-mail <span class="obrigatorio" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Ex.: maria@email.com"
+                required
+                aria-required="true"
+                autocomplete="email"
+                maxlength="200" />
+            </div>
+
+            <!-- Campo: Telefone / WhatsApp -->
+            <div class="campo">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                placeholder="Ex.: (11) 99999-9999"
+                autocomplete="tel"
+                maxlength="20" />
+            </div>
+
+            <!-- Campo: Assunto (select com opções) -->
+            <div class="campo">
+              <label for="assunto">
+                Assunto <span class="obrigatorio" aria-hidden="true">*</span>
+              </label>
+              <select
+                id="assunto"
+                name="assunto"
+                required
+                aria-required="true">
+                <option value="" disabled selected>Selecione um assunto…</option>
+                <option value="agendamento">Agendamento de Consulta</option>
+                <option value="resultado-exame">Resultado de Exame</option>
+                <option value="planos">Informações sobre Planos de Saúde</option>
+                <option value="orcamento">Orçamento de Procedimento</option>
+                <option value="elogio">Elogio</option>
+                <option value="sugestao">Sugestão</option>
+                <option value="reclamacao">Reclamação</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+
+            <!-- Campo: Mensagem -->
+            <div class="campo">
+              <label for="mensagem">
+                Mensagem <span class="obrigatorio" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                placeholder="Descreva sua dúvida, solicitação ou mensagem aqui…"
+                required
+                aria-required="true"
+                maxlength="2000"
+                rows="6"></textarea>
+            </div>
+
+            <!-- Campos obrigatórios: nota para o usuário -->
+            <p style="font-size:0.85em; color:#555; margin: 4px 0 16px;">
+              <span aria-hidden="true">*</span> Campos obrigatórios.
+            </p>
+
+            <!-- Nota de privacidade -->
+            <div class="nota-privacidade" role="note">
+              🔒 Suas informações são tratadas com <strong>total sigilo</strong> conforme a
+              Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018). Não compartilhamos
+              seus dados com terceiros.
+            </div>
+
+            <!-- Botões de ação -->
+            <div class="linha-botoes">
+              <!-- Botão enviar: submete o formulário -->
+              <button type="submit" class="btn-enviar">
+                ✉️ Enviar Mensagem
+              </button>
+
+              <!-- Botão limpar: reseta todos os campos do formulário -->
+              <button type="reset" class="btn-limpar">
+                🗑️ Limpar
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+      </section>
+    </div>
+
+    <hr />
+
+    <!-- Seção: Localização com Google Maps via Iframe -->
+    <section aria-labelledby="sec-mapa">
+      <h2 id="sec-mapa">Como Chegar</h2>
+
+      <p>
+        Estamos localizados na <strong>Av. da Saúde, 1500 – Centro, São Paulo – SP</strong>.
+        Use o mapa abaixo para se orientar:
+      </p>
+
+      <!-- Iframe com Google Maps incorporado (localização genérica para demonstração) -->
+      <div class="mapa-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1006064738936!2d-46.65702162378714!3d-23.56207036155786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.+Paulista%2C+S%C3%A3o+Paulo+-+SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+          title="Localização da Clínica Médica Vida Plena no Google Maps"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          aria-label="Mapa do Google com a localização da clínica">
+        </iframe>
+      </div>
+
+      <!-- Instruções de como chegar -->
+      <h3>Opções de Transporte</h3>
+      <ul>
+        <li>🚇 <strong>Metrô:</strong> Estação Consolação (Linha 2 – Verde) – 200m de distância</li>
+        <li>🚌 <strong>Ônibus:</strong> Linhas 775A-10, 477P-10 e 8022-10 param em frente à clínica</li>
+        <li>🚗 <strong>Carro:</strong> Estacionamento próprio gratuito para pacientes (30 vagas)</li>
+        <li>🛺 <strong>Aplicativos:</strong> Ponto de desembarque recomendado: portaria principal</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Canais de atendimento rápido -->
+    <section aria-labelledby="sec-canais-rapidos">
+      <h2 id="sec-canais-rapidos">Atendimento Rápido</h2>
+      <p>
+        Para assuntos urgentes ou agendamentos de última hora, utilize nossos canais diretos:
+      </p>
+
+      <ul class="lista-canais">
+        <li>
+          📞 Ligue agora:
+          <a href="tel:+551134567890"><strong>(11) 3456-7890</strong></a>
+        </li>
+        <li>
+          💬 WhatsApp:
+          <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer">
+            <strong>(11) 98765-4321</strong>
+          </a>
+          (link abre no WhatsApp Web ou App)
+        </li>
+        <li>
+          📧 E-mail:
+          <a href="mailto:agenda@vidaplena.med.br">agenda@vidaplena.med.br</a>
+          (resposta em até 24h úteis)
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer>
+    <p>
+      📞 <strong>(11) 3456-7890</strong> &nbsp;|&nbsp;
+      📱 <strong>(11) 98765-4321</strong> &nbsp;|&nbsp;
+      📧 <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a>
+    </p>
+    <p>
+      📍 Av. da Saúde, 1500 – Centro, São Paulo – SP, 01310-100
+    </p>
+    <p>
+      &copy; 2025 Clínica Médica Vida Plena. Todos os direitos reservados. |
+      <a href="index.html">Página Principal</a>
+    </p>
+  </footer>
+
+</body>
+</html>

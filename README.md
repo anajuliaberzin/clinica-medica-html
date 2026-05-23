@@ -1,74 +1,59 @@
-# Trilha HTML - Dio.me
-## Módulo 02 - HTML I - Conceitos Básicos
+# 🏥 Clínica Médica Vida Plena
 
-Este desafio tem como objetivo, criar um site "quase" completo, com tudo o que vimos neste módulo. Os temas que deverão ser abordados são:
-- Formulários
-- Estruturação e formatação de texto
-- Mídias
-- Tabelas
+Projeto desenvolvido como desafio prático do **Módulo 02 – HTML I: Conceitos Básicos** da trilha de desenvolvimento web da [DIO (Digital Innovation One)](https://www.dio.me/).
 
-Além de outros recursos falados nas aulas!
+## 📋 Sobre o Projeto
 
-## Instruções
-1. Você deve criar um site de uma clínica médica (você escolhe a especialidade)
-2. Este site deve conter o seguinte menu de navegação:
-    - Página Principal
-    - Sobre a clínica
-    - Horário de Atendimento
-    - Contato
-3. Deve, obrigatoriamente, utilizar todas os assuntos abordados nas aulas.
+Site completo de uma clínica médica fictícia construído com **HTML5 puro**, sem frameworks ou bibliotecas externas. O objetivo é demonstrar o domínio dos principais conceitos de HTML abordados no módulo, aplicados em um projeto realista e funcional.
 
-Abaixo como cada página deve ser criada e estruturada.
+## 🗂️ Estrutura de Páginas
 
-### Estrutura das páginas
+| Arquivo | Página | Conteúdo principal |
+|---|---|---|
+| `index.html` | Página Principal | Apresentação da clínica, lista de especialidades, mídia (vídeo e áudio) |
+| `sobre.html` | Sobre a Clínica | História, missão/visão/valores, linha do tempo, citações |
+| `horarios.html` | Horários de Atendimento | Tabela de atendimento por especialidade e dia da semana |
+| `contato.html` | Contato | Formulário, telefones, endereço e mapa via Google Maps (iframe) |
 
-Todas as páginas terão que seguir um padrão pré-definido. Como não aprendemos sobre CSS ainda, utilize o arquivo `template.html` para utilizar como base. Ele segue uma estrutura semelhante a image abaixo.
+```
+trilha-html-modulo-2/
+├── index.html
+├── sobre.html
+├── horarios.html
+├── contato.html
+└── assets/
+    ├── img/
+    ├── video/
+    └── audio/
+```
 
-![Estrutura](https://i.stack.imgur.com/9jI6f.gif)
+## 🧠 Conceitos Praticados
 
-\* _No template tem algumas cores mas é apenas para melhor visualização. Fique a vontade para alterar da melhor forma._
+- **Estrutura semântica:** `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`
+- **Formatação de texto:** `strong`, `em`, `mark`, `small`, `blockquote`, `time`
+- **Listas:** ordenadas, não ordenadas e de descrição
+- **Tabelas:** `table`, `caption`, `thead`, `tbody`, `tfoot`, `th`, `td`
+- **Formulários:** `form`, `input`, `label`, `select`, `textarea`, `button` com `required` e `placeholder`
+- **Mídias:** `video` e `audio` com múltiplos `source` e fallback
+- **Iframe:** mapa do Google Maps incorporado
+- **Imagens:** `img` com `alt`, `figure` e `figcaption`
+- **Links:** navegação interna e links externos com `target="_blank"`
+- **Meta tags:** `charset`, `viewport`, `description` e favicon
+- **Acessibilidade:** atributos `aria-label`, `aria-current`, `aria-required`
 
-No **Menu**, ficará localizado o menu de navegação (ah vá!), no **Header** de cada página ficará uma imagem, no **Footer** informações de contato, e o **Content** é o conteúdo de cada página.
-### Página Principal
-1. Deve ter uma imagem no **Header**.
-2. Em **Content** uma breve descrição sobre a clínica.
-3. **Menu** e **Footer** padrões em todas as páginas.
+## 🚀 Como Visualizar
 
-### Sobre a clínica
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** um texto falando sobre a clínica.
-3. **Menu** e **Footer** padrões em todas as páginas.
+Basta abrir qualquer arquivo `.html` diretamente no navegador — não é necessário servidor ou instalação.
 
-### Horário de Atendimento
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** um pequeno texto falando sobre os serviços, e uma tabela de preços, onde cada linha é um serviço, com o preço de cada um de acordo com os dias da semana.
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/trilha-html-modulo-2.git
 
-|Serviços |Segunda a Sexta | Sábados | Feriados |
-|---|---|---|---|
-|Clínica geral | 08h - 19h  | 08h - 14h | 08h - 14h  |
-|Psicologia | 08h - 19h  | 08h - 14h | 08h - 14h  |
-|Pediatria | 08h - 19h  | 08h - 18h | - |
-|Oftalmologia | 08h - 19h  | 08h - 18h | - |
-|||||
+# Abra o arquivo inicial
+start index.html
+```
 
-3. **Menu** e **Footer** padrões em todas as páginas.
+## 📚 Trilha
 
-
-### Contato
-1. Deve ter uma imagem diferente no **Header**.
-2. Em **Content** deve ter:
-    - Os telefones de contato (celular e whatsapp)
-    - Endereço completo da clínica
-    - Um Iframe com o Google Maps apontando o endereço da clínica
-    - Um formulário de contato com:
-        - Nome (type="text")
-        - E-mail (type="email")
-        - Assunto (type="text")
-        - Mensagem (textarea)
-        - Botões de envias e limpar formulário
-
-3. **Menu** e **Footer** padrões em todas as páginas.
-
-Desafio está lançado! Com tudo que aprendemos no Módulo II é perfeitamente possível criar este site! 
-
-Bora pra cima!
+**DIO – Formação HTML Web Developer**
+Módulo 02 · HTML I – Conceitos Básicos

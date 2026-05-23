@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas do documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conheça a história, missão, visão e valores da Clínica Médica Vida Plena." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+
+  <title>Sobre a Clínica – Clínica Médica Vida Plena</title>
+
+  <!-- Estilos compartilhados (replicados para manter cada página autossuficiente) -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f9ff; color: #222; }
+    header { background-color: #005f99; color: white; text-align: center; padding: 10px 0; }
+    header img { width: 100%; max-height: 200px; object-fit: cover; display: block; }
+    nav { background-color: #003f6b; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+    nav ul li a { display: block; color: white; text-decoration: none; padding: 14px 20px; }
+    nav ul li a:hover { background-color: #005f99; }
+    nav ul li a.ativo { background-color: #007bbd; font-weight: bold; }
+    main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+    footer { background-color: #003f6b; color: #cce4f7; text-align: center; padding: 20px; margin-top: 40px; }
+    footer a { color: #7ecff7; }
+    h1, h2, h3 { color: #005f99; }
+    hr { border: none; border-top: 2px solid #c5dff0; margin: 30px 0; }
+    img.foto-clinica { width: 100%; max-width: 700px; display: block; margin: 16px auto; border-radius: 8px;
+      border: 2px solid #c5dff0; }
+    blockquote { border-left: 4px solid #005f99; margin: 20px 0; padding: 10px 20px;
+      background: #eef6ff; font-style: italic; color: #444; }
+    .banner-sobre { background: linear-gradient(135deg, #00836e, #005f99); color: white; text-align: center;
+      padding: 50px 20px; font-size: 2rem; font-weight: bold; letter-spacing: 1px; }
+    .mvv-grid { display: flex; flex-wrap: wrap; gap: 16px; list-style: none; padding: 0; margin: 0; }
+    .mvv-grid li { background: #fff; border: 1px solid #c5dff0; border-top: 4px solid #005f99;
+      border-radius: 6px; padding: 16px; flex: 1 1 220px; }
+    .mvv-grid li h3 { margin-top: 0; color: #005f99; }
+    .timeline { list-style: none; padding: 0; border-left: 3px solid #005f99; margin-left: 16px; }
+    .timeline li { margin-bottom: 20px; padding-left: 20px; position: relative; }
+    .timeline li::before { content: ""; position: absolute; left: -9px; top: 4px;
+      width: 14px; height: 14px; background: #005f99; border-radius: 50%; }
+    .timeline li strong { color: #005f99; }
+    .valores-lista { list-style: none; padding: 0; }
+    .valores-lista li { padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid #ddeeff; }
+    .valores-lista li::before { content: "✔"; position: absolute; left: 0; color: #005f99; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header>
+    <!-- Banner da página Sobre -->
+    <img
+      src="assets/img/banner-sobre.jpg"
+      alt="Banner da página Sobre a Clínica"
+      onerror="this.style.display='none'" />
+
+    <div class="banner-sobre">
+      🌿 Sobre a Clínica Vida Plena
+    </div>
+  </header>
+
+  <!-- ===================== NAVEGAÇÃO ===================== -->
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="index.html">Página Principal</a></li>
+      <li><a href="sobre.html" class="ativo" aria-current="page">Sobre a Clínica</a></li>
+      <li><a href="horarios.html">Horário de Atendimento</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== CONTEÚDO PRINCIPAL ===================== -->
+  <main>
+
+    <!-- Seção: Introdução -->
+    <section aria-labelledby="sec-historia">
+      <h1 id="sec-historia">Nossa História</h1>
+
+      <p>
+        A <strong>Clínica Médica Vida Plena</strong> nasceu em <time datetime="2009">2009</time> do
+        sonho de um grupo de médicos comprometidos em transformar o atendimento de saúde em
+        <em>São Paulo</em>. Com foco em acolhimento, tecnologia e humanização, crescemos e nos
+        tornamos referência regional em medicina preventiva e curativa.
+      </p>
+
+      <!-- Imagem da equipe ou ambiente clínico -->
+      <figure>
+        <img
+          class="foto-clinica"
+          src="assets/img/equipe.jpg"
+          alt="Equipe médica da Clínica Médica Vida Plena reunida"
+          onerror="this.src='https://placehold.co/700x350/00836e/ffffff?text=Nossa+Equipe+M%C3%A9dica'" />
+        <figcaption style="text-align:center; color:#555; font-size:0.9em;">
+          Nossa equipe multidisciplinar
+        </figcaption>
+      </figure>
+
+      <p>
+        Ao longo dos anos, expandimos nossas instalações, ampliamos especialidades e investimos
+        continuamente em capacitação profissional. Hoje, atendemos <strong>mais de 500 pacientes
+        por mês</strong> e mantemos parcerias com os principais planos de saúde do país.
+      </p>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Linha do tempo / marcos históricos -->
+    <section aria-labelledby="sec-marcos">
+      <h2 id="sec-marcos">Marcos da Nossa Trajetória</h2>
+
+      <ol class="timeline">
+        <li>
+          <strong>2009</strong> – Fundação da clínica com 3 consultórios e equipe de 8 profissionais.
+        </li>
+        <li>
+          <strong>2012</strong> – Inauguração do laboratório de análises clínicas próprio.
+        </li>
+        <li>
+          <strong>2015</strong> – Expansão para o novo prédio com 15 consultórios e sala de procedimentos.
+        </li>
+        <li>
+          <strong>2018</strong> – Certificação pelo Conselho Regional de Medicina em boas práticas clínicas.
+        </li>
+        <li>
+          <strong>2021</strong> – Implementação do prontuário eletrônico integrado e telemedicina.
+        </li>
+        <li>
+          <strong>2024</strong> – Reconhecimento como uma das <em>melhores clínicas</em> da região
+          pelo Guia Médico Nacional.
+        </li>
+      </ol>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Missão, Visão e Valores -->
+    <section aria-labelledby="sec-mvv">
+      <h2 id="sec-mvv">Missão, Visão e Valores</h2>
+
+      <!-- Cards de Missão, Visão e Valores em lista semântica -->
+      <ul class="mvv-grid">
+        <li>
+          <h3>🎯 Missão</h3>
+          <p>
+            Promover saúde e qualidade de vida com atendimento humanizado, integrado e acessível,
+            respeitando a individualidade de cada paciente.
+          </p>
+        </li>
+        <li>
+          <h3>🔭 Visão</h3>
+          <p>
+            Ser reconhecida como a clínica de referência em saúde integral na Grande São Paulo até
+            <time datetime="2030">2030</time>, expandindo o acesso à medicina preventiva.
+          </p>
+        </li>
+        <li>
+          <h3>💎 Valores</h3>
+          <ul class="valores-lista">
+            <li>Ética e transparência</li>
+            <li>Humanização no atendimento</li>
+            <li>Excelência técnica</li>
+            <li>Respeito à diversidade</li>
+            <li>Compromisso com a saúde</li>
+            <li>Inovação contínua</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Mensagem da Diretoria -->
+    <section aria-labelledby="sec-diretoria">
+      <h2 id="sec-diretoria">Mensagem da Diretora Clínica</h2>
+
+      <!-- Subtítulo -->
+      <h3>Dra. Ana Carolina Mendes – CRM 54.321/SP</h3>
+
+      <!-- Citação em destaque usando blockquote -->
+      <blockquote cite="#">
+        "Cuidar de pessoas é mais do que tratar doenças — é olhar o ser humano em sua
+        totalidade. Cada consulta é uma oportunidade de fazer a diferença na vida de alguém."
+      </blockquote>
+
+      <p>
+        Com mais de <strong>20 anos de experiência</strong> em medicina de família e comunidade,
+        a Dra. Ana Carolina fundou a Clínica Vida Plena com o objetivo de criar um espaço
+        onde os pacientes se sentissem <em>acolhidos, ouvidos e respeitados</em>.
+      </p>
+
+      <p>
+        Sob sua liderança, a clínica construiu uma cultura organizacional baseada em
+        <strong>empatia</strong>, <strong>colaboração</strong> e busca constante pela
+        melhoria dos processos e da qualidade assistencial.
+      </p>
+
+      <!-- Imagem da diretora ou ambiente interno -->
+      <figure>
+        <img
+          class="foto-clinica"
+          src="assets/img/diretora.jpg"
+          alt="Dra. Ana Carolina Mendes, diretora clínica da Clínica Vida Plena"
+          onerror="this.src='https://placehold.co/700x350/005f99/ffffff?text=Dra.+Ana+Carolina+Mendes'" />
+        <figcaption style="text-align:center; color:#555; font-size:0.9em;">
+          Dra. Ana Carolina Mendes – Diretora Clínica
+        </figcaption>
+      </figure>
+    </section>
+
+    <hr />
+
+    <!-- Seção: Informações sobre o espaço -->
+    <section aria-labelledby="sec-estrutura">
+      <h2 id="sec-estrutura">Nossa Estrutura</h2>
+
+      <p>
+        A clínica ocupa uma área de <strong>1.200 m²</strong> distribuídos em dois andares,
+        com <em>acessibilidade total</em> para pessoas com mobilidade reduzida.
+      </p>
+
+      <h3>O que você encontra aqui:</h3>
+      <ul>
+        <li>15 consultórios médicos equipados</li>
+        <li>Sala de procedimentos ambulatoriais</li>
+        <li>Laboratório de análises clínicas</li>
+        <li>Sala de espera climatizada e acolhedora</li>
+        <li>Recepção eletrônica com totem de autoatendimento</li>
+        <li>Farmácia conveniência parceira</li>
+        <li>Estacionamento próprio com 30 vagas (gratuito para pacientes)</li>
+        <li>Acesso Wi-Fi gratuito para pacientes</li>
+      </ul>
+
+      <!-- Nota de rodapé da seção -->
+      <p>
+        <small>
+          * Todos os ambientes passam por higienização rigorosa conforme protocolos da
+          Vigilância Sanitária e normas da ANVISA.
+        </small>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer>
+    <p>
+      📞 <strong>(11) 3456-7890</strong> &nbsp;|&nbsp;
+      📱 <strong>(11) 98765-4321</strong> &nbsp;|&nbsp;
+      📧 <a href="mailto:contato@vidaplena.med.br">contato@vidaplena.med.br</a>
+    </p>
+    <p>
+      📍 Av. da Saúde, 1500 – Centro, São Paulo – SP, 01310-100
+    </p>
+    <p>
+      &copy; 2025 Clínica Médica Vida Plena. Todos os direitos reservados. |
+      <a href="index.html">Página Principal</a>
+    </p>
+  </footer>
+
+</body>
+</html>
